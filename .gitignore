@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+
+# Data & artifacts
+data/
+models/
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
