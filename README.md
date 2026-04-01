@@ -17,7 +17,8 @@ It covers the full **research and development workflow** related to semantic ima
 - Design and compare multiple segmentation architectures:
   - U-Net (baseline)
   - U-Net with backbone
-  - DeepLabV3+
+  - DeepLabV3+ without data augmentation
+  - DeepLabV3+ with data augmentation
 - Build a preprocessing and data augmentation pipeline.
 - Evaluate model performance using appropriate metrics:
   - Pixel Accuracy
@@ -60,11 +61,16 @@ Several architectures were implemented, trained, and compared:
 
 - **U-Net** (baseline)
 - **U-Net + ResNet50 backbone**
-- **DeepLabV3+ + ResNet50 backbone**
+- **DeepLabV3+ without data augmentation**
+- **DeepLabV3+ with data augmentation**
 
 The **DeepLabV3+ architecture was implemented manually**, mainly for compatibility and fine control over the model components.
 
-Only the final DeepLabV3+ model was trained with **data augmentation**, using the **Albumentations** library. No augmentation was applied to the baseline models in order to keep comparisons interpretable.
+Only the final DeepLabV3+ model was trained with **data augmentation**, using the **Albumentations** library.
+
+This allowed a controlled evaluation of the impact of augmentation on:
+- performance metrics (mIoU, Dice, Pixel Accuracy)
+- model generalization and robustness
 
 The entire modeling pipeline is implemented using **TensorFlow / Keras**.
 
@@ -113,7 +119,9 @@ The final retained model is:
 - trained with data augmentation
 - selected based on superior mIoU performance and qualitative robustness
 
-This model was considered the best compromise between segmentation quality, architectural complexity, and readiness for production deployment.
+Although the performance gain brought by data augmentation remains moderate in terms of raw metrics, it significantly improves the model robustness and generalization capacity.
+
+This makes the augmented DeepLabV3+ model more suitable for real-world deployment scenarios.
 
 ---
 

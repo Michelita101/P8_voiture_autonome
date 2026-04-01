@@ -1,5 +1,5 @@
 Résultats U-Net baseline
 
-loss                 : 0.4250
-compile_metrics      : 0.7458
-training_time        : 8.58 sec
+loss                 : 0.4309
+compile_metrics      : 0.7440
+training_time        : 7.68 sec

@@ -1,0 +1,5 @@
+Résultats No Aug DeepLabV3
+
+loss                      : 0.1863
+compile_metrics           : 0.9395
+training_time             : 15.24 sec

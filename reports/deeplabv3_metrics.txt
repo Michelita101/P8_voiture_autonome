@@ -1,5 +1,5 @@
 Résultats DeepLabV3
 
-loss                      : 0.1622
-compile_metrics           : 0.9419
-training_time             : 17.78 sec
+loss                      : 0.1789
+compile_metrics           : 0.9383
+training_time             : 13.81 sec

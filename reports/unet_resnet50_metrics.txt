@@ -1,5 +1,5 @@
 Résultats U-Net ResNet50
 
-loss                 : 0.2340
-compile_metrics      : 0.8106
-training_time        : 8.41 sec
+loss                 : 0.2270
+compile_metrics      : 0.8073
+training_time        : 7.21 sec
